@@ -1,5 +1,3 @@
-# Dynamic Join Greetings Documentation
-
 The official Dynamic Join Greetings documentation is available at:
 
 https://swornhero.com/wiki/dynamic-join-greetings
